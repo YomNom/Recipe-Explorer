@@ -1,0 +1,1 @@
+C:\Maui Apps\yongjy_RecipeExplorer\yongjy_RecipeExplorer.csproj;arm64

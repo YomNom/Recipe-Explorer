@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="yongjy_RecipeExplorer.RecipeDetail"
+             Title="RecipeDetail">
+    <Grid RowDefinitions="Auto, Auto, Auto, *" Padding="20">
+        <Image Grid.Row="0" x:Name="RecipeImage" HeightRequest="300"/>
+        <Label Grid.Row="1" x:Name="LblImageCredit" FontSize="8"/>
+        <Label Grid.Row="2" x:Name="LblRecipeName" FontSize="Title" FontAttributes="Bold"/>
+        <Label Grid.Row="3" x:Name="LblRecipeDescription" FontSize="14"/>
+    </Grid>
+</ContentPage>

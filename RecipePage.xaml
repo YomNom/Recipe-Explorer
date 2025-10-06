@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="yongjy_RecipeExplorer.RecipePage"
+             Title="RecipePage"
+             NavigationPage.HasNavigationBar="False">
+    <Grid RowDefinitions="Auto,*">
+        <Frame Grid.Row="0" BackgroundColor="LightBlue" Padding="10">
+            <Label Text="Recipe List" FontSize="25" FontAttributes="Bold"
+               HorizontalTextAlignment="Center" 
+               VerticalTextAlignment="Center" />
+        </Frame>
+
+        <CollectionView Grid.Row="1"
+                        x:Name="LvRecipes"
+                        SelectionMode="Single" SelectionChanged="LvRecipes_ItemSelected">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <HorizontalStackLayout Margin="20" Padding="10">
+                        <Image HeightRequest="50" WidthRequest="60"
+                               Source="{Binding ImageName}"/>
+                        <Label Text="{Binding Name}" FontSize="Medium"/>
+                    </HorizontalStackLayout>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </Grid>
+</ContentPage>

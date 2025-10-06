@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Maui Apps\\yongjy_RecipeExplorer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BECE6DD9-85F5-427B-9935-F8ABF14D0FEC}|yongjy_RecipeExplorer.csproj|c:\\maui apps\\yongjy_recipeexplorer\\recipedetail.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BECE6DD9-85F5-427B-9935-F8ABF14D0FEC}|yongjy_RecipeExplorer.csproj|solutionrelative:recipedetail.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BECE6DD9-85F5-427B-9935-F8ABF14D0FEC}|yongjy_RecipeExplorer.csproj|c:\\maui apps\\yongjy_recipeexplorer\\recipedetail.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BECE6DD9-85F5-427B-9935-F8ABF14D0FEC}|yongjy_RecipeExplorer.csproj|solutionrelative:recipedetail.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BECE6DD9-85F5-427B-9935-F8ABF14D0FEC}|yongjy_RecipeExplorer.csproj|c:\\maui apps\\yongjy_recipeexplorer\\recipepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BECE6DD9-85F5-427B-9935-F8ABF14D0FEC}|yongjy_RecipeExplorer.csproj|solutionrelative:recipepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RecipeDetail.xaml.cs",
+              "DocumentMoniker": "C:\\Maui Apps\\yongjy_RecipeExplorer\\RecipeDetail.xaml.cs",
+              "RelativeDocumentMoniker": "RecipeDetail.xaml.cs",
+              "ToolTip": "C:\\Maui Apps\\yongjy_RecipeExplorer\\RecipeDetail.xaml.cs",
+              "RelativeToolTip": "RecipeDetail.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T00:50:05.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RecipeDetail.xaml",
+              "DocumentMoniker": "C:\\Maui Apps\\yongjy_RecipeExplorer\\RecipeDetail.xaml",
+              "RelativeDocumentMoniker": "RecipeDetail.xaml",
+              "ToolTip": "C:\\Maui Apps\\yongjy_RecipeExplorer\\RecipeDetail.xaml",
+              "RelativeToolTip": "RecipeDetail.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-06T00:48:16.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RecipePage.xaml",
+              "DocumentMoniker": "C:\\Maui Apps\\yongjy_RecipeExplorer\\RecipePage.xaml",
+              "RelativeDocumentMoniker": "RecipePage.xaml",
+              "ToolTip": "C:\\Maui Apps\\yongjy_RecipeExplorer\\RecipePage.xaml",
+              "RelativeToolTip": "RecipePage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-06T00:41:00.597Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
