@@ -38,8 +38,7 @@
               "RelativeToolTip": "RecipeDetail.xaml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-06T00:50:05.602Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-06T00:50:05.602Z"
             },
             {
               "$type": "Document",
@@ -49,7 +48,7 @@
               "RelativeDocumentMoniker": "RecipeDetail.xaml",
               "ToolTip": "C:\\Maui Apps\\yongjy_RecipeExplorer\\RecipeDetail.xaml",
               "RelativeToolTip": "RecipeDetail.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2025-10-06T00:48:16.379Z",
               "EditorCaption": ""
@@ -64,8 +63,7 @@
               "RelativeToolTip": "RecipePage.xaml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-06T00:41:00.597Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-06T00:41:00.597Z"
             }
           ]
         }
