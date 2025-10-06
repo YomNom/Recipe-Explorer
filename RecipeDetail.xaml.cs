@@ -9,5 +9,9 @@ public partial class RecipeDetail : ContentPage
         LblImageCredit.Text = "Image From " + Recipe.ImageCredits; 
         LblRecipeName.Text = Recipe.Name;
         LblRecipeDescription.Text = Recipe.Description;
+        LblCategory.Text = "Category > " + Recipe.Category;
+        LblIngredients.Text = "Ingredients: " + Recipe.Ingredients + "\n";
+        LblInstructions.Text = "INSTRUCTIONS\n" + Recipe.Instructions;
+        LblPrepTime.Text = "Prep Time: " + Recipe.PrepTime;
     }
 }

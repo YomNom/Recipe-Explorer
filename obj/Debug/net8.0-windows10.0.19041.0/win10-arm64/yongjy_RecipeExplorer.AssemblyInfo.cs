@@ -18,7 +18,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("yongjy_RecipeExplorer")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+6724b7d9e6b7db69211a55849db5fe22fc0bed72")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+c20813c415f52a49da7e65ae991ec752ef81b0d3")]
 [assembly: System.Reflection.AssemblyProductAttribute("yongjy_RecipeExplorer")]
 [assembly: System.Reflection.AssemblyTitleAttribute("yongjy_RecipeExplorer")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

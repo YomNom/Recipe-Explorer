@@ -1041,3 +1041,4 @@ C:\Maui Apps\yongjy_RecipeExplorer\obj\Debug\net8.0-android\stamp\_ConvertResour
 C:\Maui Apps\yongjy_RecipeExplorer\obj\Debug\net8.0-android\stamp\_GenerateJavaStubs.stamp
 C:\Maui Apps\yongjy_RecipeExplorer\obj\Debug\net8.0-android\stamp\_GeneratePackageManagerJava.stamp
 C:\Maui Apps\yongjy_RecipeExplorer\obj\Debug\net8.0-android\stamp\_ResolveLibraryProjectImports.stamp
+C:\Maui Apps\yongjy_RecipeExplorer\obj\Debug\net8.0-android\yongjy_RecipeExplorer.sourcelink.json
